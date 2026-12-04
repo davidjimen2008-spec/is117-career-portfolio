@@ -47,7 +47,7 @@ Related: [classmate issue #20](https://github.com/davidjimen2008-spec/is117-care
 
 # Review 2 — Plan — Portfolio (November 14, 2026)
 
-**Checkpoint:** IS117-005, due November 23, 2026 at 11:30 a.m. ET. This section extends the existing career research rather than repeating a competitor report.
+**Checkpoint:** IS117-005, due November 30, 2026 at 11:30 a.m. ET. This section extends the existing career research rather than repeating a competitor report.
 
 ## Reader, goal, and evidence
 
@@ -138,7 +138,7 @@ The links below are **repository commit evidence**, not proof that a browser tes
 
 ## November 23 checkpoint update — React documentary and final verification
 
-**Current Canvas deadline:** November 23, 2026, 11:30 a.m. Eastern. The earlier November 16 date in the project history refers to the original checkpoint and does not override Canvas.
+**Current Canvas deadline:** November 30, 2026, 11:30 a.m. Eastern. The earlier November 16 date in the project history refers to the original checkpoint and does not override Canvas.
 
 ### React documentary reflection — student-provided response
 
@@ -175,3 +175,30 @@ The links below are **repository commit evidence**, not proof that a browser tes
 ### Browser verification reported by student — November 23, 2026
 
 **Environment:** Student's desktop browser (exact browser/version not confirmed). **Observed by student:** The published Portfolio Plan opened successfully, and the three project repository links (ABOVE THE MEAN, Student Tutoring Platform, Career Portfolio) worked when tested from the published Plan. These are student-reported manual results, not independently executed browser tests by the AI assistant. **Additional student-reported result:** The published Plan looked good at the requested 375 × 812 mobile viewport; no visible layout issue was reported. **Additional student-reported result:** Desktop layout at the requested 1440 × 900 viewport also looked good, with no visible layout issue reported. **Additional student-reported result:** Tab key moved focus through links on the published Plan, with visible focus highlighting. **Still pending:** Shakti's final independent reviewer retry.
+
+
+## December 4 — Final Plan submission update
+
+The revised Canvas checkpoint was due November 30 at 11:30 a.m. Eastern. Earlier work is retained above.
+
+### Layout, tools and visual direction
+
+Compare VitePress (existing documentation, simple Markdown publishing and navigation), plain HTML/CSS/JavaScript (direct control with little setup), and React with Vite (reusable project cards and shared layout, but additional setup). For the documentation retain VitePress; for the proposed portfolio layouts prefer reusable components if React is used, without claiming implementation. Both layouts should use a restrained neutral palette, clear headings, consistent spacing, readable contrast and visible project/code links. Project-first emphasizes evidence; résumé-first emphasizes credentials. This is a proposed visual direction for student confirmation.
+
+### Privacy and measurement
+
+Keep the career reflection in Canvas only. Review the résumé before publication: remove home address, student ID, private contact details and other unnecessary personal information; do not publish credentials or secrets in GitHub. Use only real profile links. LinkedIn and public résumé URL remain pending unless the student supplies them.
+
+Measure time to locate both project stories, personal contributions and résumé from the homepage. Use a stopwatch and a simple results table; target two minutes, record missing items and compare the same tasks in A and B. Use browser developer tools for mobile viewport checks and keyboard-only navigation. This is a measurement plan, not a completed A/B test.
+
+### AI decision review
+
+AI-assisted review identified three separate decisions: retain project-first because it prioritizes evidence; preserve the existing VitePress record rather than start a new documentation site; add explicit privacy and measurement criteria before requesting implementation. These are proposed decisions for student review, not claims of student approval. The student should read and revise these choices before requesting code.
+
+### Peer feedback and verification
+
+[Shakti's November 23 initial feedback](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27#issuecomment-7106064288) identified reviewer attribution, contribution wording and live checks. The [owner response](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27#issuecomment-7106136638) links the reviewer-status fix and clarifies evidence limitations. The [November 23 owner verification report](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27#issuecomment-7106418168) records student-reported successful page opening, three repository links, 375 × 812 mobile and 1440 × 900 desktop layouts, and Tab navigation. These are historical student-reported results, not newly executed tests. The final independent retry is still pending; keep issue #27 open. Ask the reviewer to explain US2 in their own words and describe how to test it, then record their response and any resulting revision. If waiting, contact Professor Williams as instructed.
+
+### Submission
+
+Submit the single [published Plan link](https://davidjimen2008-spec.github.io/is117-career-portfolio/portfolio/plan) in Canvas. [Repository](https://github.com/davidjimen2008-spec/is117-career-portfolio) · [Peer feedback and retry](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27). The published page could not be independently opened by the assistant on December 4; student should confirm deployment and page access before submitting. No Canvas submission or final peer approval is claimed.
