@@ -7,7 +7,9 @@ layout: doc
 
 Enterprise AI student at NJIT exploring software engineering, web development and AI.
 
-[GitHub](https://github.com/davidjimen2008-spec) · [LinkedIn](https://www.linkedin.com/in/david-jimenez-1674173b7) · [Build comparison](./build)
+**Target role: Frontend Engineering Intern** — showcasing web projects, usability decisions and implementation evidence.
+
+[GitHub](https://github.com/davidjimen2008-spec) · [LinkedIn](https://www.linkedin.com/in/david-jimenez-1674173b7) · [Build comparison](./build) · [Improve review](./improve)
 
 ::: tip Quick project navigation
 [**ABOVE THE MEAN — T-shirt project**](#above-the-mean) · [**Campus Tutor Connect — Group project**](#campus-tutor-connect)
@@ -38,7 +40,7 @@ A clothing-store concept exploring brand identity and a simulated shopping exper
 - Identified documentation improvements around audience needs, visual style, typography, mobile observations and shopping controls in [issue #3](https://github.com/davidjimen2008-spec/is117-brand-studio/issues/3). The issue records requested improvements, not proof that every check passed.
 - Used AI to assist implementation and documentation while providing design direction and reviewing the resulting experience.
 
-**Implementation and status:** Repository evidence documents demo checkout and SQLite storage; production commerce is not claimed. Browser verification of this portfolio remains pending.
+**Implementation and status:** Repository evidence documents demo checkout and SQLite storage; production commerce is not claimed. Student-reported portfolio checks completed December 5, 2026; independent peer retry is pending.
 
 [Project repository](https://github.com/davidjimen2008-spec/is117-brand-studio) · [Checkout code evidence](https://github.com/davidjimen2008-spec/is117-brand-studio/commit/3050b703d95e871dc943c963d0960565365b70ba) · [Current project site](https://davidjimen2008-spec.github.io/is117-brand-studio/)
 

@@ -15,6 +15,7 @@ export default defineConfig({
       { text: 'Compare Roles', link: '/research/comparison' },
       { text: 'Portfolio Roadmap', link: '/portfolio/plan' },
       { text: 'Build A/B', link: '/portfolio/build' },
+      { text: 'Improve', link: '/portfolio/improve' },
       { text: 'Review & Sources', link: '/review/log' }
     ],
     sidebar: [

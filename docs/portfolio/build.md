@@ -1,5 +1,7 @@
 # Review 3 — Build A/B — Portfolio
 
+**Next checkpoint:** [Review 4 — Improve — Portfolio](./improve) · [Peer issue #28](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/28). The dedicated Improve record documents the actual change and pending reviewer retry.
+
 December 5, 2026 · IS117-005
 
 ## Live versions
