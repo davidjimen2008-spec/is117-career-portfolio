@@ -37,3 +37,7 @@ No classmate test or live browser pass is claimed.
 ## Self-test finding — December 5, 2026
 
 Student reported that Campus Tutor Connect was difficult to find in both layouts. Decision: implement prominent quick links to both featured projects near the top of each page, with explicit section anchors. AI implemented the change. Retest: open each layout, click Campus Tutor Connect in quick navigation, and confirm the case study and contribution are visible. Result pending. This is student self-testing, not independent peer feedback.
+
+## Expanded contribution evidence
+
+Both layouts now distinguish student-reported layout direction and usability testing from AI-assisted implementation. Brand Studio issues [#1](https://github.com/davidjimen2008-spec/is117-brand-studio/issues/1) and [#3](https://github.com/davidjimen2008-spec/is117-brand-studio/issues/3) document design decisions and requested improvements. TutorConnect issues [#1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) and [#2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2) distinguish the student's research review request from Shakti's integration proposal. No unverified coding or peer-test claims added.
