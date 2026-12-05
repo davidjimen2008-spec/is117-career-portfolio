@@ -21,7 +21,7 @@ This feedback is documented as a student report in [GitHub issue #28](https://gi
 **Change:** Added theme-aware horizontal dividers above documentation headings and between major content areas. The improvement applies to both A and B, keeping the comparison fair and maintaining light/dark color compatibility. Both layouts also display the target role prominently, so a reviewer can identify the intended role without guessing.
 
 - [Implementation commit — section dividers (#28)](https://github.com/davidjimen2008-spec/is117-career-portfolio/commit/9b009a612de10421ec67a1700bd7d1060c00d8f3)
-- [Review 4 record and target-role clarification (this update)](https://github.com/davidjimen2008-spec/is117-career-portfolio/commits/main/)
+- [Review 4 record and target-role clarification](https://github.com/davidjimen2008-spec/is117-career-portfolio/commit/25857f9baac9c45b77a6214cbb4a912daee81dc4)
 - [Peer issue and retry request #28](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/28)
 
 **Use of AI:** The student reported the peer's comments, selected the projects-first layout and approved a divider-based improvement. AI assisted with CSS, documentation and GitHub implementation. A published change is evidence of code changes, not of a classmate's completed retest.
@@ -46,7 +46,7 @@ Ask the reviewer to open [Layout A](./layout-a) **without coaching** and repeat 
 
 ## Accuracy, links and status
 
-- All three repositories, both profiles, both case studies and the résumé are linked above for direct inspection; links still need a post-change browser click-through before they can be marked checked.
+- All three repositories were confirmed accessible through GitHub on December 5. The latest VitePress deployment completed successfully ([workflow evidence](https://github.com/davidjimen2008-spec/is117-career-portfolio/actions/runs/47495654477)). Source inspection confirms both layouts contain the target role, both case studies, contributions, résumé, both profile links and all three repository links. Post-change browser click-through and visual/keyboard checks remain pending. Résumé dates in Layout B match the public résumé draft; personal claims still require student confirmation.
 - **ABOVE THE MEAN:** classroom storefront with a simulated checkout, not a real commercial purchase system.
 - **Campus Tutor Connect:** group project **in progress**; no completed live tutoring-booking service is claimed. Partner Shakti's work is credited on both layouts.
 - **Résumé:** student-supplied public draft with contact information intentionally omitted. Experience dates and achievement claims are student-supplied, not independently verified employment records.
