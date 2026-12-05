@@ -30,15 +30,15 @@ Ask a classmate to start each layout without coaching. Record elapsed time, clic
 | Keyboard navigation works | Pass | Pass |
 | **Total** | **9/9** | **9/9** |
 
-Results reported by the student after testing both published layouts. No elapsed times, click counts, or independent reviewer results were supplied. Target-role identification was not separately confirmed.
+Results reported by the student after testing both published layouts. No elapsed times, click counts, or individual peer task results were supplied. Student-reported peer preference and design feedback are recorded below. Target-role identification was not separately confirmed.
 
 ## Choice
 Final student preference: Layout A (projects first). Both layouts passed all nine reported self-checks. A prioritizes project evidence for a recruiter, consistent with the original plan; this is the documented design rationale, not a measured speed advantage.
 
 ## Feedback and retry
-Prior Plan feedback: [issue #27](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27). Decision: implement real profile and résumé links now that supplied, retain contribution evidence boundaries, and build both planned approaches. New independent Build A/B review and retry are pending. Record reviewer findings, decisions, linked fixes, actual checks and retry before closing. If waiting on reviewer, contact Professor Williams.
+Prior Plan feedback: [issue #27](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27). Decision: implement real profile and résumé links now that supplied, retain contribution evidence boundaries, and build both planned approaches. Build A/B peer feedback has been reported by the student; reviewer retry is pending. Record reviewer findings, decisions, linked fixes, actual checks and retry before closing. If waiting on reviewer, contact Professor Williams.
 
-Student-reported live browser checks passed; no independent classmate test is claimed.
+Student-reported live browser checks passed; the peer feedback below is separately attributed to Shakti as reported by the student.
 
 ## Self-test finding — December 5, 2026
 
@@ -48,6 +48,12 @@ Student reported that Campus Tutor Connect was difficult to find in both layouts
 
 Both layouts now distinguish student-reported layout direction and usability testing from AI-assisted implementation. Brand Studio issues [#1](https://github.com/davidjimen2008-spec/is117-brand-studio/issues/1) and [#3](https://github.com/davidjimen2008-spec/is117-brand-studio/issues/3) document design decisions and requested improvements. TutorConnect issues [#1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) and [#2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2) distinguish the student's research review request from Shakti's integration proposal. No unverified coding or peer-test claims added.
 
-## Outstanding requirement
+## Build A/B peer feedback — December 5, 2026
 
-The student reported that Shakti is unavailable for this review. Independent classmate feedback and reviewer retry remain pending; professor approval of a self-test substitute has not been obtained. The student should contact the professor and complete the private Canvas reflection separately.
+The student reports that Shakti tested both layouts and preferred A (projects first). She liked the format but felt the text appeared to float without clear section boundaries. She requested dividing lines to separate information on each page.
+
+**Decision and change:** Accept the feedback. AI implemented theme-aware horizontal dividers above documentation section and subsection headings and at the home section boundary. Both layouts retain their original content and ordering. The goal is clearer scanning without changing the comparison.
+
+[Peer feedback and retry request (#28)](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/28).
+
+**Verification:** Reviewer retry and individual peer findability results remain pending. Check both layouts in light and dark modes, confirm sections are visually distinct, and repeat the original findability checks. No peer timing or click counts have been supplied. Keep the issue open until reviewer confirmation.

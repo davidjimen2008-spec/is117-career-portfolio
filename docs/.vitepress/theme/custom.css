@@ -217,3 +217,8 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   .VPNavBar.has-sidebar .title { width: 200px !important; min-width: 200px !important; flex-basis: 200px !important; }
   .VPNavBar .container { padding-left: 20px !important; padding-right: 20px !important; }
 }
+
+/* Peer feedback #28: visually separate content sections. */
+.VPDoc .vp-doc h2 { border-top: 1px solid var(--vp-c-divider); margin-top: 36px; padding-top: 24px; }
+.VPDoc .vp-doc h3 { border-top: 1px solid var(--vp-c-divider); margin-top: 28px; padding-top: 18px; }
+.career-section-top { border-top: 1px solid var(--vp-c-divider); }
