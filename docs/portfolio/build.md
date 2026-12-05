@@ -21,7 +21,7 @@ Ask a classmate to start each layout without coaching. Record elapsed time, clic
 |---|---|---|
 | Identify target role | Pending | Pending |
 | Find ABOVE THE MEAN and my contribution | Pending | Pending |
-| Find Campus Tutor Connect and my contribution | Pending | Pending |
+| Find Campus Tutor Connect and my contribution | Initial findability failed; retest pending | Initial findability failed; retest pending |
 | Open all three repository links | Pending | Pending |
 | Open résumé, GitHub and LinkedIn | Pending | Pending |
 | Mobile, desktop and keyboard navigation | Pending | Pending |
@@ -33,3 +33,7 @@ Provisional preference: A, because the recruiter can see project evidence earlie
 Prior Plan feedback: [issue #27](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27). Decision: implement real profile and résumé links now that supplied, retain contribution evidence boundaries, and build both planned approaches. New independent Build A/B review and retry are pending. Record reviewer findings, decisions, linked fixes, actual checks and retry before closing. If waiting on reviewer, contact Professor Williams.
 
 No classmate test or live browser pass is claimed.
+
+## Self-test finding — December 5, 2026
+
+Student reported that Campus Tutor Connect was difficult to find in both layouts. Decision: implement prominent quick links to both featured projects near the top of each page, with explicit section anchors. AI implemented the change. Retest: open each layout, click Campus Tutor Connect in quick navigation, and confirm the case study and contribution are visible. Result pending. This is student self-testing, not independent peer feedback.
