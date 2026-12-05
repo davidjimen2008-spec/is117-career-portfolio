@@ -1,0 +1,35 @@
+# Review 3 — Build A/B — Portfolio
+
+December 5, 2026 · IS117-005
+
+## Live versions
+- [Layout A — Projects first](./layout-a)
+- [Layout B — Résumé first](./layout-b)
+- [Public résumé draft](./resume)
+- [Repository and setup](https://github.com/davidjimen2008-spec/is117-career-portfolio) · [Original plan](./plan)
+
+## Build and design decisions
+Both versions contain the same two featured project stories, contribution evidence, professional profiles and résumé link. A prioritizes project evidence; B prioritizes education, experience and skills. A presents project case studies immediately after the introduction; B presents a résumé summary and a project jump link first. Both use the existing VitePress stack and responsive CSS. Local setup: npm install, npm run docs:dev, npm run docs:build.
+
+## Contributions and AI
+Student reported design and implementation verification for earlier projects; linked commits document concrete work, not proof of successful runtime tests. The student supplied the résumé, LinkedIn and approved privacy-safe publication. AI drafted and implemented these A/B pages, styles and comparison record. Student review of the new implementation is pending. Private career reflection belongs in Canvas.
+
+## Same checks for both layouts
+Ask a classmate to start each layout without coaching. Record elapsed time, clicks, whether each item was found, and any confusion. Repeat on desktop and mobile; check keyboard navigation.
+
+| Check | A | B |
+|---|---|---|
+| Identify target role | Pending | Pending |
+| Find ABOVE THE MEAN and my contribution | Pending | Pending |
+| Find Campus Tutor Connect and my contribution | Pending | Pending |
+| Open all three repository links | Pending | Pending |
+| Open résumé, GitHub and LinkedIn | Pending | Pending |
+| Mobile, desktop and keyboard navigation | Pending | Pending |
+
+## Choice
+Provisional preference: A, because the recruiter can see project evidence earlier. Final choice awaits actual comparison results.
+
+## Feedback and retry
+Prior Plan feedback: [issue #27](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/27). Decision: implement real profile and résumé links now that supplied, retain contribution evidence boundaries, and build both planned approaches. New independent Build A/B review and retry are pending. Record reviewer findings, decisions, linked fixes, actual checks and retry before closing. If waiting on reviewer, contact Professor Williams.
+
+No classmate test or live browser pass is claimed.

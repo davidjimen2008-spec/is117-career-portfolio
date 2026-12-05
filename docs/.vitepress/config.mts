@@ -14,6 +14,7 @@ export default defineConfig({
       { text: 'Career Paths', link: '/research/roles' },
       { text: 'Compare Roles', link: '/research/comparison' },
       { text: 'Portfolio Roadmap', link: '/portfolio/plan' },
+      { text: 'Build A/B', link: '/portfolio/build' },
       { text: 'Review & Sources', link: '/review/log' }
     ],
     sidebar: [
