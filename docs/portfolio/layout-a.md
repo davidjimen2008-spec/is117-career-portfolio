@@ -55,6 +55,6 @@ A shared student tutoring project with Shakti Anandkumar. **My role: layout dire
 ## Résumé and background
 NJIT Enterprise AI · NASA HUNCH finalist · RTX Future Ready Engineers Program intern.
 
-[Read full résumé](./resume)
+[Read full résumé](./layout-b)
 
 
