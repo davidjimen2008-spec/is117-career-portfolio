@@ -12,7 +12,7 @@ description: Project stories, design decisions, and source-linked evidence from 
       <p class="portfolio-lede">I'm David Jimenez, an NJIT Enterprise AI student exploring software engineering, web development, and AI. Here you'll find the projects I've helped shape, the decisions behind them, and links to the work itself.</p>
       <div class="portfolio-actions">
         <a class="portfolio-button primary" href="./portfolio/layout-a">Explore my projects <span aria-hidden="true">↗</span></a>
-        <a class="portfolio-button secondary" href="./portfolio/resume">View résumé</a>
+        <a class="portfolio-button secondary" href="./portfolio/layout-b">View résumé</a>
       </div>
       <div class="portfolio-socials" aria-label="Professional profiles">
         <a href="https://github.com/davidjimen2008-spec">GitHub <span aria-hidden="true">↗</span></a>
@@ -74,7 +74,7 @@ description: Project stories, design decisions, and source-linked evidence from 
       <span class="portfolio-kicker">A little about me</span>
       <h2>Curiosity backed by follow-through.</h2>
       <p>My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, and projects that bring research, interface decisions, and review together.</p>
-      <a class="portfolio-inline-link" href="./portfolio/resume">See education, experience, and skills <span aria-hidden="true">→</span></a>
+      <a class="portfolio-inline-link" href="./portfolio/layout-b">See education, experience, and skills <span aria-hidden="true">→</span></a>
     </div>
     <div class="portfolio-research-card">
       <span class="portfolio-kicker">Behind the projects</span>
