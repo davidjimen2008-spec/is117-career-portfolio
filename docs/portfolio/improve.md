@@ -28,28 +28,28 @@ This feedback is documented as a student report in [GitHub issue #28](https://gi
 
 ## Findability checklist and retry
 
-Ask the reviewer to open [Layout A](./layout-a) **without coaching** and repeat the following tasks **after the improvement**. Record each actual outcome, including any hesitation; check mobile and keyboard navigation as well.
+On December 7, Shakti posted her [after-fix peer review](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/28#issuecomment-7473018860). She personally reviewed both layouts visually, confirmed the résumé, profiles and all three repository links open, preferred A because projects come first, and requested no further visual changes. Her content inspection was AI-assisted, not an independently observed uncoached findability test.
 
-| Reviewer task | Where to look | After-fix peer result |
-|---|---|---|
-| Name the target role | Intro: Frontend Engineering Intern | **Awaiting confirmation** |
-| Find ABOVE THE MEAN case study and my contribution | [Layout A — ABOVE THE MEAN](./layout-a#above-the-mean) | **Awaiting confirmation** |
-| Find Campus Tutor Connect case study and my contribution | [Layout A — Campus Tutor Connect](./layout-a#campus-tutor-connect) | **Awaiting confirmation** |
-| Open the public résumé | [Résumé](./resume) | **Awaiting confirmation** |
-| Open both professional profiles | [LinkedIn](https://www.linkedin.com/in/david-jimenez-1674173b7) and [GitHub](https://github.com/davidjimen2008-spec) | **Awaiting confirmation** |
-| Open all three repositories | [Brand Studio](https://github.com/davidjimen2008-spec/is117-brand-studio), [TutorConnect](https://github.com/davidjimen2008-spec/is117-group-business), [Portfolio](https://github.com/davidjimen2008-spec/is117-career-portfolio) | **Awaiting confirmation** |
-| Confirm section boundaries are easier to follow | [Layout A](./layout-a) and [Layout B](./layout-b) | **Awaiting confirmation** |
+| Reviewer task | After-fix result |
+|---|---|
+| Name target role | Frontend Engineering Intern — AI-assisted source confirmation |
+| Find ABOVE THE MEAN and contribution | AI-assisted source confirmation |
+| Find Campus Tutor Connect and contribution | AI-assisted source confirmation |
+| Open résumé | Personally confirmed by Shakti |
+| Open LinkedIn and GitHub | Personally confirmed by Shakti |
+| Open all three repositories | Personally confirmed by Shakti |
+| Review updated appearance | Both layouts approved by Shakti; no further visual changes requested |
 
-**Existing student self-test:** On December 5, the student reported that both layouts passed nine checks recorded in [Build A/B](./build#same-checks-for-both-layouts): project discovery, contributions, repositories, résumé, profiles, mobile, keyboard and page loading. Those checks were student-reported **before the new peer-requested dividers**, not a substitute for the reviewer's after-fix retry.
+**Owner verification:** December 5 student-reported checks for both layouts remain in [Build A/B](./build#same-checks-for-both-layouts). On December 7 David additionally reported that mobile and keyboard navigation passed after the improvements. Exact viewport, timing and separate per-layout results were not supplied for this final check.
 
-**Reviewer retry status:** Shakti has been requested in [issue #28](https://github.com/davidjimen2008-spec/is117-career-portfolio/issues/28) to repeat the tasks and verify the improved section clarity. Her confirmation has **not yet been received**. Keep the issue open until the retry and findings are documented. If she cannot retry, contact Professor Williams and explain the status.
+**Reviewer retry status:** Visual and link retry received. Independent uncoached discovery of role, projects and contributions remains unconfirmed; exact timings and peer keyboard/mobile checks were not recorded. Keep issue #28 open pending confirmation of independent findability. No further visual redesign is requested.
 
 ## Accuracy, links and status
 
-- All three repositories were confirmed accessible through GitHub on December 5. The latest VitePress deployment completed successfully ([workflow evidence](https://github.com/davidjimen2008-spec/is117-career-portfolio/actions/runs/47495654477)). Source inspection confirms both layouts contain the target role, both case studies, contributions, résumé, both profile links and all three repository links. Post-change browser click-through and visual/keyboard checks remain pending. Résumé dates in Layout B match the public résumé draft; personal claims still require student confirmation.
+- All three repositories were confirmed accessible through GitHub on December 5. The latest VitePress deployment completed successfully ([workflow evidence](https://github.com/davidjimen2008-spec/is117-career-portfolio/actions/runs/47495654477)). Source inspection confirms both layouts contain the target role, both case studies, contributions, résumé, both profile links and all three repository links. Shakti confirmed post-change résumé, profile and repository links and visual appearance; David reported passing final mobile and keyboard checks on December 7. Résumé dates in Layout B match the public résumé draft; personal claims still require student confirmation.
 - **ABOVE THE MEAN:** classroom storefront with a simulated checkout, not a real commercial purchase system.
 - **Campus Tutor Connect:** group project **in progress**; no completed live tutoring-booking service is claimed. Partner Shakti's work is credited on both layouts.
 - **Résumé:** student-supplied public draft with contact information intentionally omitted. Experience dates and achievement claims are student-supplied, not independently verified employment records.
-- **Private reflection:** complete the full career reflection in Canvas, not on the public portfolio.
+- **Private reflection:** David confirmed completion in Canvas on December 7; reflection content remains private and was not independently inspected.
 
 When the group project finishes, update this same case-study link with verified work and current status.
