@@ -7,7 +7,7 @@ December 5, 2026 · IS117-005
 ## Live versions
 - [Layout A — Projects first](./layout-a)
 - [Layout B — Résumé first](./layout-b)
-- [Public résumé draft](./resume)
+- [Public résumé draft](./layout-b)
 - [Repository and setup](https://github.com/davidjimen2008-spec/is117-career-portfolio) · [Original plan](./plan)
 
 ## Build and design decisions
