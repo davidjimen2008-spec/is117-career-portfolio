@@ -64,18 +64,16 @@ description: Project stories, design decisions, and source-linked evidence from 
     </div>
   </section>
 
-  <section class="portfolio-bottom-grid" aria-label="Background and research">
-    <div class="portfolio-background"><figure class="editorial-image "><img src="/images/editorial-about.svg" alt="About illustration image placeholder"><figcaption>About illustration · replaceable image</figcaption></figure>
-      <span class="portfolio-kicker">A little about me</span>
-      <h2>Curiosity backed by follow-through.</h2>
-      <p>My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, and projects that bring research, interface decisions, and review together.</p>
-      <a class="portfolio-inline-link" href="./portfolio/resume">See education, experience, and skills <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="portfolio-research-card">
-      <span class="portfolio-kicker">Behind the projects</span>
-      <h2>Research you can trace.</h2>
-      <p>See how employer-posting notes connect to project ideas, planned checks, and review decisions. The documentation distinguishes completed work from proposals and pending verification.</p>
-      <a class="portfolio-inline-link" href="./research/comparison">Follow the evidence trail <span aria-hidden="true">→</span></a>
+  <section class="editorial-about-section" aria-labelledby="about-title">
+    <figure class="editorial-image"><img src="/images/editorial-about.svg" alt="About illustration placeholder"><figcaption>About illustration · replaceable image</figcaption></figure>
+    <div><span class="portfolio-kicker">About me</span><h2 id="about-title">Curiosity backed by follow-through.</h2><p>I'm David Jimenez, an Enterprise AI student at NJIT exploring software engineering, web development and AI-assisted development.</p><p>My projects combine research, interface design, implementation and testing. I use GitHub to document decisions and collaborate on improvements.</p><a class="portfolio-inline-link" href="./portfolio/resume">Education, experience and skills →</a></div>
+  </section>
+  <section class="editorial-evidence" aria-labelledby="evidence-title">
+    <span class="portfolio-kicker">Behind the projects</span><h2 id="evidence-title">Research you can trace.</h2>
+    <div class="editorial-evidence-grid">
+      <article><h3>Research</h3><p>Explore employer expectations and how they informed my project decisions.</p><a href="./research/comparison">Compare the findings ↗</a></article>
+      <article><h3>Design &amp; testing</h3><p>See how I compared two portfolio layouts and documented the results.</p><a href="./portfolio/build">Explore the A/B comparison ↗</a></article>
+      <article><h3>Feedback &amp; revisions</h3><p>Follow the review process and the improvements made after feedback.</p><a href="./portfolio/improve">Read the improvement record ↗</a></article>
     </div>
   </section>
 
