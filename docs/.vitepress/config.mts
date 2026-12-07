@@ -5,6 +5,7 @@ export default defineConfig({
   title: 'David Jimenez | Portfolio',
   description: 'Project stories, design decisions, and source-linked evidence from David Jimenez, an NJIT Enterprise AI student.',
   base: '/is117-career-portfolio/',
+  appearance: 'force-dark',
   cleanUrls: true,
   themeConfig: {
     siteTitle: 'David Jimenez',
