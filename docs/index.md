@@ -43,6 +43,10 @@ description: Project stories, design decisions, and source-linked evidence from 
     </div>
     <div class="portfolio-project-grid">
       <article class="portfolio-project-card">
+        <figure class="portfolio-project-image">
+          <img src="/images/above-the-mean-live.png" alt="Screenshot of the live ABOVE THE MEAN storefront, showing its white T-shirt product, shopping controls, and fictional demo price.">
+          <figcaption>ABOVE THE MEAN live storefront · captured Dec 7, 2026</figcaption>
+        </figure>
         <div class="portfolio-card-top"><span>01 / INDIVIDUAL PROJECT</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
         <h3>ABOVE THE MEAN</h3>
         <p class="portfolio-project-type">Brand Studio · Clothing-store concept</p>
@@ -51,6 +55,10 @@ description: Project stories, design decisions, and source-linked evidence from 
         <div class="portfolio-project-meta"><span>Demo checkout and SQLite work are documented; production commerce is not claimed.</span><a href="https://davidjimen2008-spec.github.io/is117-brand-studio/">Visit website <span aria-hidden="true">↗</span></a></div>
       </article>
       <article class="portfolio-project-card accent-teal">
+        <figure class="portfolio-project-image">
+          <img src="/images/campus-tutor-connect-live.png" alt="Screenshot of the live Campus Tutor Connect homepage, introducing its sample tutoring demo and describing the project status.">
+          <figcaption>Campus Tutor Connect live homepage · captured Dec 7, 2026</figcaption>
+        </figure>
         <div class="portfolio-card-top"><span>02 / SHARED TEAM PROJECT</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
         <h3>Campus Tutor Connect</h3>
         <p class="portfolio-project-type">Student Tutoring Platform · In progress</p>
@@ -84,5 +92,5 @@ description: Project stories, design decisions, and source-linked evidence from 
     </div>
   </section>
 
-  <footer class="portfolio-footer"><span>Thanks for taking a look.</span><div><a href="https://github.com/davidjimen2008-spec">GitHub</a><a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn</a><a href="./review/log">Review history</a></div></footer>
+  <footer class="portfolio-footer"><span>Thanks for taking a look.</span><div><a href="https://github.com/davidjimen2008-spec">GitHub</a><a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn</a></div></footer>
 </div>

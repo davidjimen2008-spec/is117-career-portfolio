@@ -428,6 +428,9 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 }
 .portfolio-project-card:hover { transform: translateY(-3px); border-color: #9c96df; box-shadow: 0 15px 32px #252d4618; }
 .portfolio-project-card:nth-child(3) { grid-column: 1 / -1; min-height: auto; }
+.portfolio-project-image { margin: 0 0 20px; overflow: hidden; border: 1px solid var(--portfolio-line); border-radius: 10px; background: var(--portfolio-surface-soft); }
+.portfolio-project-image img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: top center; }
+.portfolio-project-image figcaption { padding: 8px 10px; color: var(--portfolio-muted); font-size: 10px; line-height: 1.5; }
 .portfolio-card-top { color: var(--portfolio-muted); font-size: 9px; font-weight: 800; letter-spacing: .105em; }
 .portfolio-card-mark { color: var(--portfolio-accent); font-size: 18px; }
 .accent-teal .portfolio-card-mark { color: var(--portfolio-teal); }
@@ -450,6 +453,8 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 .portfolio-bottom-grid p { margin: 0 0 16px; color: var(--portfolio-muted); font-size: 12px; line-height: 1.75; }
 .portfolio-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 1px solid var(--portfolio-line); color: var(--portfolio-muted); font-size: 11px; }
 .portfolio-footer > div { display: flex; flex-wrap: wrap; gap: 18px; }
+.VPFooter .message [role="navigation"] { display: inline-flex; flex-wrap: wrap; gap: 0 14px; margin-left: 14px; }
+.VPFooter .message [role="navigation"] a { white-space: nowrap; }
 .portfolio-button:focus-visible, .portfolio-home a:focus-visible { outline: 3px solid #3b91a8; outline-offset: 4px; }
 
 /* Consistent, readable documentation surfaces across the remaining pages. */

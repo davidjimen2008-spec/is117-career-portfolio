@@ -12,10 +12,9 @@ export default defineConfig({
     logo: undefined,
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Layout A', link: '/portfolio/layout-a' },
-      { text: 'Layout B', link: '/portfolio/layout-b' },
-      { text: 'Career research', link: '/research/roles' },
-      { text: 'Review history', link: '/review/log' }
+      { text: 'Projects', link: '/#work-title' },
+      { text: 'Résumé', link: '/portfolio/resume' },
+      { text: 'Career research', link: '/research/roles' }
     ],
     sidebar: [
       { text: 'Portfolio', items: [
@@ -38,7 +37,7 @@ export default defineConfig({
       { icon: 'linkedin', link: 'https://www.linkedin.com/in/david-jimenez-1674173b7' }
     ],
     footer: {
-      message: 'IS117-005 · Project work, source-linked evidence, and transparent status',
+      message: 'IS117-005 · Project work, source-linked evidence, and transparent status <span role="navigation" aria-label="More portfolio links"><a href="/is117-career-portfolio/portfolio/layout-a">Layout A</a><a href="/is117-career-portfolio/portfolio/layout-b">Layout B</a><a href="/is117-career-portfolio/review/log">Review history</a></span>',
       copyright: 'Career information changes. Verify requirements on original employer sites.'
     },
     search: { provider: 'local' }
