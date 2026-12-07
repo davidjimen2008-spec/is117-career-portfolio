@@ -48,7 +48,7 @@ description: Project stories, design decisions, and source-linked evidence from 
         <p class="portfolio-project-type">Brand Studio · Clothing-store concept</p>
         <p>A brand and storefront concept shaped around a clean shopping experience. My reported contribution centers on visual direction, user experience, and quality review.</p>
         <div class="portfolio-tags" aria-label="Project themes"><span>Visual direction</span><span>User experience</span><span>Demo checkout</span></div>
-        <div class="portfolio-project-meta"><span>Demo checkout and SQLite work are documented; production commerce is not claimed.</span><a href="./portfolio/layout-a#above-the-mean">Read the case study <span aria-hidden="true">→</span></a></div>
+        <div class="portfolio-project-meta"><span>Demo checkout and SQLite work are documented; production commerce is not claimed.</span><a href="https://davidjimen2008-spec.github.io/is117-brand-studio/">Visit website <span aria-hidden="true">↗</span></a></div>
       </article>
       <article class="portfolio-project-card accent-teal">
         <div class="portfolio-card-top"><span>02 / SHARED TEAM PROJECT</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
@@ -56,7 +56,7 @@ description: Project stories, design decisions, and source-linked evidence from 
         <p class="portfolio-project-type">Student Tutoring Platform · In progress</p>
         <p>A group project exploring a clearer path to finding tutoring. My reported contributions include layout direction, usability evaluation, a first-time learner persona, and research coordination.</p>
         <div class="portfolio-tags" aria-label="Project themes"><span>Research</span><span>Information design</span><span>Teamwork</span></div>
-        <div class="portfolio-project-meta"><span>Shared work with Shakti Anandkumar, whose contributions are credited in the case study.</span><a href="./portfolio/layout-a#campus-tutor-connect">Read the case study <span aria-hidden="true">→</span></a></div>
+        <div class="portfolio-project-meta"><span>Shared work with Shakti Anandkumar, whose contributions are credited in the case study.</span><a href="https://davidjimen2008-spec.github.io/is117-group-business/">Visit website <span aria-hidden="true">↗</span></a></div>
       </article>
       <article class="portfolio-project-card accent-amber">
         <div class="portfolio-card-top"><span>03 / RESEARCH &amp; DOCUMENTATION</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
