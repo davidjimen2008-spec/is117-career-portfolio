@@ -12,15 +12,15 @@ export default defineConfig({
     logo: undefined,
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Projects', link: '/portfolio/layout-a', activeMatch: '^/portfolio/layout-[ab]$' },
-      { text: 'Résumé', link: '/portfolio/resume' },
+      { text: 'Layout A', link: '/portfolio/layout-a' },
+      { text: 'Layout B', link: '/portfolio/layout-b' },
       { text: 'Career research', link: '/research/roles' },
       { text: 'Review history', link: '/review/log' }
     ],
     sidebar: [
       { text: 'Portfolio', items: [
-        { text: 'Featured projects', link: '/portfolio/layout-a' },
-        { text: 'Résumé', link: '/portfolio/resume' },
+        { text: 'Layout A', link: '/portfolio/layout-a' },
+        { text: 'Layout B', link: '/portfolio/layout-b' },
         { text: 'Build comparison', link: '/portfolio/build' },
         { text: 'Improve review', link: '/portfolio/improve' }
       ] },
