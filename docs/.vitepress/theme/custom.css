@@ -510,3 +510,145 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 @media (prefers-reduced-motion: reduce) {
   .portfolio-home *, .portfolio-home *::before, .portfolio-home *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Shared motion system for the home page and every documentation route. */
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--vp-nav-height) + 18px); }
+body { position: relative; isolation: isolate; background-image: none; }
+.dark body { background-image: none; }
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: -12%;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 12% 14%, #7569df12 0%, transparent 42%),
+    radial-gradient(ellipse at 88% 58%, #4aa9a30c 0%, transparent 40%);
+  content: '';
+  animation: portfolio-ambient-drift 32s ease-in-out infinite alternate;
+}
+.dark body::before {
+  background:
+    radial-gradient(ellipse at 12% 14%, #796fed18 0%, transparent 42%),
+    radial-gradient(ellipse at 88% 58%, #3ca99c10 0%, transparent 40%);
+}
+@keyframes portfolio-ambient-drift {
+  from { transform: translate3d(-1%, -1%, 0) scale(1); }
+  to { transform: translate3d(1%, 1%, 0) scale(1.04); }
+}
+#scroll-progress {
+  position: fixed;
+  z-index: 1001;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--vp-c-brand-1), #3aa895);
+  transition: transform .12s linear;
+}
+.motion-reveal {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition:
+    opacity .55s cubic-bezier(.2, .7, .2, 1),
+    transform .55s cubic-bezier(.2, .7, .2, 1),
+    border-color .2s ease,
+    box-shadow .2s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.motion-reveal.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
+html.route-leaving .VPContent {
+  opacity: .76;
+  transform: translate3d(0, 4px, 0);
+  transition: opacity .14s ease, transform .14s ease;
+}
+html.route-entering .VPContent { animation: portfolio-route-enter .32s ease both; }
+@keyframes portfolio-route-enter {
+  from { opacity: .82; transform: translate3d(0, 6px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Nav underline follows the active route and responds to pointer or keyboard. */
+.VPNavBarMenuLink {
+  position: relative;
+  transition: color .2s ease;
+}
+.VPNavBarMenuLink::after {
+  position: absolute;
+  right: 12px;
+  bottom: 17px;
+  left: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--vp-c-brand-1);
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .22s ease;
+}
+.VPNavBarMenuLink:hover::after,
+.VPNavBarMenuLink:focus-visible::after,
+.VPNavBarMenuLink.active::after { transform: scaleX(1); }
+.VPNavBarMenuLink.active { color: var(--vp-c-brand-1); }
+.VPSidebarItem .link, .VPDoc .vp-doc a { transition: color .18s ease, background-color .18s ease; }
+.VPSidebarItem.is-active > .item > .link { border-radius: 6px; }
+
+/* Project cards, links, images, and the hero visual respond to input. */
+.portfolio-project-card:hover,
+.portfolio-project-card:focus-within {
+  transform: translateY(-5px) scale(1.012);
+  border-color: #9289df;
+  box-shadow: 0 18px 38px #252d4622;
+}
+.portfolio-visual { transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+.portfolio-visual:hover { transform: translateY(-3px); border-color: #6d64bf; box-shadow: 0 30px 72px #14172a30; }
+.portfolio-step { border-radius: 10px; transition: background-color .2s ease, transform .2s ease; }
+.portfolio-step:hover { transform: translateX(4px); background: #ffffff0a; }
+.portfolio-button, .portfolio-project-meta a, .portfolio-inline-link { transition: color .2s ease, transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.portfolio-button:active { transform: translateY(0) scale(.985); }
+.portfolio-button span[aria-hidden="true"],
+.portfolio-project-meta a span[aria-hidden="true"],
+.portfolio-inline-link span[aria-hidden="true"] {
+  display: inline-block;
+  transition: transform .2s ease;
+}
+.portfolio-button:hover span[aria-hidden="true"],
+.portfolio-project-meta a:hover span[aria-hidden="true"],
+.portfolio-inline-link:hover span[aria-hidden="true"] { transform: translateX(4px); }
+.VPDoc .vp-doc img, .portfolio-home img {
+  border-radius: 12px;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+.VPDoc .vp-doc img:hover, .portfolio-home img:hover {
+  transform: scale(1.025);
+  box-shadow: 0 14px 32px #252d4624;
+}
+.portfolio-project-card:focus-within,
+.portfolio-button:focus-visible,
+.VPNavBarMenuLink:focus-visible,
+.VPDoc .vp-doc a:focus-visible {
+  outline: 3px solid #3b91a8;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body::before { animation: none; }
+  #scroll-progress { transition: none; }
+  .motion-reveal, .motion-reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  html.route-entering .VPContent { animation: none; }
+  .portfolio-home *, .portfolio-home *::before, .portfolio-home *::after,
+  .VPNavBarMenuLink, .portfolio-project-card, .portfolio-visual,
+  .portfolio-step, .VPDoc .vp-doc img {
+    transition-duration: .01ms !important;
+  }
+  .portfolio-project-card:hover, .portfolio-project-card:focus-within,
+  .portfolio-visual:hover, .portfolio-step:hover,
+  .VPDoc .vp-doc img:hover, .portfolio-home img:hover { transform: none; }
+}

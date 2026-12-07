@@ -11,7 +11,7 @@ export default defineConfig({
     logo: undefined,
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Projects', link: '/portfolio/layout-a' },
+      { text: 'Projects', link: '/portfolio/layout-a', activeMatch: '^/portfolio/layout-[ab]$' },
       { text: 'Résumé', link: '/portfolio/resume' },
       { text: 'Career research', link: '/research/roles' },
       { text: 'Review history', link: '/review/log' }
