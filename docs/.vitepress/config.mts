@@ -2,24 +2,28 @@ import { defineConfig } from 'vitepress'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
-  title: 'Frontend Futures',
-  description: 'Evidence-led frontend career research and portfolio planning',
+  title: 'David Jimenez | Portfolio',
+  description: 'Project stories, design decisions, and source-linked evidence from David Jimenez, an NJIT Enterprise AI student.',
   base: '/is117-career-portfolio/',
   cleanUrls: true,
   themeConfig: {
-    siteTitle: 'Frontend Futures',
+    siteTitle: 'David Jimenez',
     logo: undefined,
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Career Paths', link: '/research/roles' },
-      { text: 'Compare Roles', link: '/research/comparison' },
-      { text: 'Portfolio Roadmap', link: '/portfolio/plan' },
-      { text: 'Build A/B', link: '/portfolio/build' },
-      { text: 'Improve', link: '/portfolio/improve' },
-      { text: 'Review & Sources', link: '/review/log' }
+      { text: 'Projects', link: '/portfolio/layout-a' },
+      { text: 'Résumé', link: '/portfolio/resume' },
+      { text: 'Career research', link: '/research/roles' },
+      { text: 'Review history', link: '/review/log' }
     ],
     sidebar: [
-      { text: 'Explore careers', items: [
+      { text: 'Portfolio', items: [
+        { text: 'Featured projects', link: '/portfolio/layout-a' },
+        { text: 'Résumé', link: '/portfolio/resume' },
+        { text: 'Build comparison', link: '/portfolio/build' },
+        { text: 'Improve review', link: '/portfolio/improve' }
+      ] },
+      { text: 'Career research', items: [
         { text: 'Employer role cards', link: '/research/roles' },
         { text: 'Role comparison', link: '/research/comparison' }
       ] },
@@ -28,9 +32,12 @@ export default defineConfig({
         { text: 'Review & decisions', link: '/review/log' }
       ] }
     ],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/davidjimen2008-spec/is117-career-portfolio' }],
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/davidjimen2008-spec' },
+      { icon: 'linkedin', link: 'https://www.linkedin.com/in/david-jimenez-1674173b7' }
+    ],
     footer: {
-      message: 'IS117-005 · Source-linked research · Research dated November 12, 2026',
+      message: 'IS117-005 · Project work, source-linked evidence, and transparent status',
       copyright: 'Career information changes. Verify requirements on original employer sites.'
     },
     search: { provider: 'local' }

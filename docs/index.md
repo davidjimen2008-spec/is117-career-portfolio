@@ -1,57 +1,88 @@
 ---
 layout: home
-title: Home
-description: Explore real frontend roles and turn employer evidence into portfolio decisions.
+title: David Jimenez — Portfolio
+description: Project stories, design decisions, and source-linked evidence from David Jimenez, an NJIT Enterprise AI student.
 ---
 
-<div class="career-home">
-  <section class="career-hero" aria-labelledby="career-title">
-    <div>
-      <span class="career-eyebrow">IS117 · Career research project</span>
-      <h1 class="career-title" id="career-title">Your future in <em>frontend</em> starts here.</h1>
-      <p class="career-lede">Explore real internship and junior developer roles, compare the skills employers ask for, and build a portfolio plan backed by original sources.</p>
-      <div class="career-actions">
-        <a class="career-btn primary" href="./research/roles">Explore career paths →</a>
-        <a class="career-btn secondary" href="./research/comparison">Compare the roles</a>
+<div class="portfolio-home">
+  <section class="portfolio-hero" aria-labelledby="portfolio-title">
+    <div class="portfolio-hero-copy">
+      <span class="portfolio-eyebrow">NJIT · Enterprise AI · Project portfolio</span>
+      <h1 class="portfolio-title" id="portfolio-title">Thoughtful work.<br><em>Clear evidence.</em></h1>
+      <p class="portfolio-lede">I'm David Jimenez, an NJIT Enterprise AI student exploring software engineering, web development, and AI. Here you'll find the projects I've helped shape, the decisions behind them, and links to the work itself.</p>
+      <div class="portfolio-actions">
+        <a class="portfolio-button primary" href="./portfolio/layout-a">Explore my projects <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-button secondary" href="./portfolio/resume">View résumé</a>
+      </div>
+      <div class="portfolio-socials" aria-label="Professional profiles">
+        <a href="https://github.com/davidjimen2008-spec">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <div class="career-visual" aria-label="Illustrative frontend skill map, not measured proficiency">
-      <div class="career-visual-top"><span>FRONTEND / SKILL MAP</span><span class="career-dots"><i></i><i></i><i></i></span></div>
-      <h3>What employers mention</h3>
-      <div class="career-skill"><label><span>JavaScript &amp; TypeScript</span><span>Core skill</span></label><div class="career-track"><span style="width:90%"></span></div></div>
-      <div class="career-skill"><label><span>React &amp; UI components</span><span>Framework</span></label><div class="career-track"><span style="width:76%"></span></div></div>
-      <div class="career-skill"><label><span>Responsive design</span><span>Experience</span></label><div class="career-track"><span style="width:66%"></span></div></div>
-      <div class="career-skill"><label><span>APIs &amp; integration</span><span>Development</span></label><div class="career-track"><span style="width:57%"></span></div></div>
-      <div class="career-visual-foot">Illustrative categories only · Bar lengths are decorative, not research statistics.</div>
-    </div>
+    <aside class="portfolio-visual" aria-label="How I approach project work">
+      <div class="portfolio-visual-head"><span>HOW I APPROACH THE WORK</span><span class="portfolio-spark" aria-hidden="true">✳</span></div>
+      <div class="portfolio-steps">
+        <div class="portfolio-step"><span class="portfolio-step-no">01</span><div><strong>Understand</strong><p>Start with the audience, research, and the problem to solve.</p></div></div>
+        <div class="portfolio-step"><span class="portfolio-step-no">02</span><div><strong>Shape</strong><p>Turn findings into clear layouts and considered project decisions.</p></div></div>
+        <div class="portfolio-step"><span class="portfolio-step-no">03</span><div><strong>Show the evidence</strong><p>Link contributions, project status, and implementation records.</p></div></div>
+      </div>
+      <div class="portfolio-visual-foot"><span class="portfolio-status-dot" aria-hidden="true"></span> Project details include source links and honest status notes.</div>
+    </aside>
   </section>
-  <div class="career-highlights" aria-label="Research overview">
-    <div class="career-highlight"><strong>02</strong><span>Original employer role cards</span></div>
-    <div class="career-highlight"><strong>04</strong><span>Documented research improvements</span></div>
-    <div class="career-highlight"><strong>01</strong><span>Evidence-led portfolio roadmap</span></div>
+
+  <div class="portfolio-facts" aria-label="Portfolio overview">
+    <div><strong>02</strong><span>Featured case studies</span></div>
+    <div><strong>03</strong><span>Project repositories</span></div>
+    <div><strong>01</strong><span>Shared team project</span></div>
   </div>
-  <section aria-labelledby="explore-heading">
-    <div class="career-section-top">
-      <div><div class="career-kicker">Explore the research</div><h2 class="career-heading" id="explore-heading">From job posting to project plan.</h2></div>
-      <p class="career-sub">A practical guide through the evidence, the differences between roles, and the work worth building next.</p>
+
+  <section class="portfolio-section" aria-labelledby="work-title">
+    <div class="portfolio-section-heading">
+      <div><span class="portfolio-kicker">Selected work</span><h2 id="work-title">Projects with a point of view.</h2></div>
+      <p>Each story explains the project, my contribution, and what the linked evidence does—and doesn't—show.</p>
     </div>
-    <div class="career-grid">
-      <a class="career-card" href="./research/roles"><span class="career-icon" aria-hidden="true">↗</span><h3>Career paths</h3><p>Explore the New York Times internship and Priceline junior frontend role with original employer links.</p><span class="career-link">View role cards →</span></a>
-      <a class="career-card" href="./research/comparison"><span class="career-icon" aria-hidden="true">≋</span><h3>Compare opportunities</h3><p>See where job responsibilities, qualifications, and technology requirements overlap or differ.</p><span class="career-link">Compare jobs →</span></a>
-      <a class="career-card" href="./portfolio/plan"><span class="career-icon" aria-hidden="true">⌘</span><h3>Portfolio roadmap</h3><p>Turn React, responsive design, and API findings into proposed projects and measurable checks.</p><span class="career-link">See the roadmap →</span></a>
-      <a class="career-card" href="./research/roles#source-verification-register"><span class="career-icon" aria-hidden="true">◎</span><h3>Original sources</h3><p>Check where employer information came from, when it was recorded, and what remains unverified.</p><span class="career-link">Inspect evidence →</span></a>
-      <a class="career-card" href="./portfolio/plan#test-plan-with-measurable-acceptance-criteria"><span class="career-icon" aria-hidden="true">✓</span><h3>Skills &amp; testing</h3><p>Review concrete mobile, desktop, keyboard, React, and API acceptance criteria.</p><span class="career-link">Explore checks →</span></a>
-      <a class="career-card" href="./review/log"><span class="career-icon" aria-hidden="true">◇</span><h3>Review history</h3><p>Follow GitHub issues, merged fixes, verification notes, and remaining peer-review steps.</p><span class="career-link">See review log →</span></a>
+    <div class="portfolio-project-grid">
+      <article class="portfolio-project-card">
+        <div class="portfolio-card-top"><span>01 / INDIVIDUAL PROJECT</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
+        <h3>ABOVE THE MEAN</h3>
+        <p class="portfolio-project-type">Brand Studio · Clothing-store concept</p>
+        <p>A brand and storefront concept shaped around a clean shopping experience. My reported contribution centers on visual direction, user experience, and quality review.</p>
+        <div class="portfolio-tags" aria-label="Project themes"><span>Visual direction</span><span>User experience</span><span>Demo checkout</span></div>
+        <div class="portfolio-project-meta"><span>Demo checkout and SQLite work are documented; production commerce is not claimed.</span><a href="./portfolio/layout-a#above-the-mean">Read the case study <span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="portfolio-project-card accent-teal">
+        <div class="portfolio-card-top"><span>02 / SHARED TEAM PROJECT</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
+        <h3>Campus Tutor Connect</h3>
+        <p class="portfolio-project-type">Student Tutoring Platform · In progress</p>
+        <p>A group project exploring a clearer path to finding tutoring. My reported contributions include layout direction, usability evaluation, a first-time learner persona, and research coordination.</p>
+        <div class="portfolio-tags" aria-label="Project themes"><span>Research</span><span>Information design</span><span>Teamwork</span></div>
+        <div class="portfolio-project-meta"><span>Shared work with Shakti Anandkumar, whose contributions are credited in the case study.</span><a href="./portfolio/layout-a#campus-tutor-connect">Read the case study <span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="portfolio-project-card accent-amber">
+        <div class="portfolio-card-top"><span>03 / RESEARCH &amp; DOCUMENTATION</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
+        <h3>Career research</h3>
+        <p class="portfolio-project-type">Employer evidence · Research portfolio</p>
+        <p>Original role sources, a comparison of employer expectations, and a traceable plan connecting findings to proposed project work.</p>
+        <div class="portfolio-tags" aria-label="Research topics"><span>Source evaluation</span><span>Career planning</span><span>Review history</span></div>
+        <div class="portfolio-project-meta"><span>Research notes are dated; role availability and some source details remain unverified.</span><a href="./research/roles">Explore the research <span aria-hidden="true">→</span></a></div>
+      </article>
     </div>
-    <section class="career-process" aria-labelledby="process-title">
-      <div class="career-kicker">How the research works</div>
-      <h2 class="career-heading" id="process-title">Research. Compare. Create.</h2>
-      <div class="career-process-grid">
-        <div class="career-process-step"><b>01 / Explore original postings</b><p>Read the two dated employer role cards and check the source links.</p></div>
-        <div class="career-process-step"><b>02 / Find the overlap</b><p>Separate employer evidence from interpretation and compare the skill requirements.</p></div>
-        <div class="career-process-step"><b>03 / Plan what to build</b><p>Connect findings to proposed features, test criteria, and review evidence.</p></div>
-      </div>
-    </section>
-    <div class="career-note"><span aria-hidden="true">ⓘ</span><div><strong>Research transparency.</strong> Job descriptions were recorded November 12, 2026 and may change. Check original employer pages before applying. Portfolio features and software tests are proposed, not completed. Personal reflections remain private in Canvas. AI assistance was used to organize research and documentation.</div></div>
   </section>
+
+  <section class="portfolio-bottom-grid" aria-label="Background and research">
+    <div class="portfolio-background">
+      <span class="portfolio-kicker">A little about me</span>
+      <h2>Curiosity backed by follow-through.</h2>
+      <p>My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, and projects that bring research, interface decisions, and review together.</p>
+      <a class="portfolio-inline-link" href="./portfolio/resume">See education, experience, and skills <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="portfolio-research-card">
+      <span class="portfolio-kicker">Behind the projects</span>
+      <h2>Research you can trace.</h2>
+      <p>See how employer-posting notes connect to project ideas, planned checks, and review decisions. The documentation distinguishes completed work from proposals and pending verification.</p>
+      <a class="portfolio-inline-link" href="./research/comparison">Follow the evidence trail <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <footer class="portfolio-footer"><span>Thanks for taking a look.</span><div><a href="https://github.com/davidjimen2008-spec">GitHub</a><a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn</a><a href="./review/log">Review history</a></div></footer>
 </div>

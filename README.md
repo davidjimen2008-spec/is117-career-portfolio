@@ -1,6 +1,6 @@
-# IS117 Career Portfolio Research
+# David Jimenez — Career Portfolio
 
-VitePress documentation for web-development career research, checked November 12, 2026.
+Public VitePress portfolio featuring project case studies, résumé information, and evidence-led career research. Project stories distinguish personal contributions, shared work, and repository evidence; proposed features and pending checks are not presented as completed work.
 
 **Expected GitHub Pages URL after repository creation and successful deployment:** https://davidjimen2008-spec.github.io/is117-career-portfolio/ (not yet verified live)
 
