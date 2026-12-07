@@ -658,76 +658,12 @@ html.route-entering .VPContent { animation: portfolio-route-enter .32s ease both
   .VPDoc .vp-doc img:hover, .portfolio-home img:hover { transform: none; }
 }
 
-/* Editorial redesign — warm paper, ink, and restrained accents. */
-:root {
- --vp-c-bg:#f8f6f1; --vp-c-bg-alt:#efede5; --vp-c-bg-soft:#efede5;
- --vp-c-text-1:#222820; --vp-c-text-2:#4d5148; --vp-c-text-3:#66695f;
- --vp-c-brand-1:#98442f; --vp-c-brand-2:#813a29; --vp-c-brand-3:#98442f;
- --vp-c-divider:#c9c7bd; --vp-c-border:#c9c7bd; --vp-c-gutter:#c9c7bd;
- --portfolio-ink:#222820; --portfolio-muted:#4d5148; --portfolio-accent:#98442f;
- --portfolio-teal:#304c40; --portfolio-line:#c9c7bd; --portfolio-surface:#f8f6f1; --portfolio-surface-soft:#efede5;
-}
-body::before {display:none}
-.VPNavBar {background:var(--vp-c-bg);border-bottom:1px solid #222820;backdrop-filter:none}
-.VPNavBar .title {font-family:Georgia,'Times New Roman',serif;font-size:clamp(24px,3vw,40px);font-weight:600;letter-spacing:-.045em}
-.VPNavBar .title::after {content:'.';color:#98442f}
-.VPNavBarMenuLink::after {height:1px;border-radius:0}
-.portfolio-home {max-width:1320px;margin:auto;padding:64px 32px 0;color:#222820}
-.portfolio-home .portfolio-hero {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;padding:20px 0 68px;align-items:center}
-.portfolio-home .portfolio-title,.portfolio-home h2,.portfolio-home h3,.editorial-workshop summary,.VPDoc .vp-doc h1,.VPDoc .vp-doc h2,.VPDoc .vp-doc h3 {font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.035em}
-.portfolio-home .portfolio-title {font-size:clamp(48px,6vw,88px);line-height:1.02}
-.portfolio-home .portfolio-title em {font-style:italic;color:#98442f}
-.portfolio-home .portfolio-eyebrow,.portfolio-home .portfolio-kicker {background:none;border:0;border-radius:0;padding:0;color:#98442f;letter-spacing:.12em;font-size:11px;font-weight:700}
-.portfolio-home .portfolio-eyebrow::before {width:24px;height:1px;border-radius:0;background:#98442f}
-.portfolio-home .portfolio-lede {font-family:Georgia,serif;font-size:21px;line-height:1.55;color:#333a31}
-.portfolio-home .portfolio-button {border-radius:0;box-shadow:none;min-height:42px}
-.portfolio-home .portfolio-button.primary {background:#222820;box-shadow:none}
-.portfolio-home .portfolio-button.secondary {background:transparent;border-color:#222820}
-.editorial-image {margin:0 0 20px;min-width:0}
-.editorial-image img {display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:0}
-.editorial-image figcaption {font-size:11px;color:#66695f;padding:8px 0;border-bottom:1px solid #c9c7bd}
-.portfolio-home img:hover {transform:none;box-shadow:none}
-.editorial-workshop {display:grid;grid-template-columns: .8fr 1.2fr;gap:50px;background:#eeede4;border-top:2px solid #304c40;padding:36px;margin-bottom:56px}
-.editorial-workshop h2 {font-size:clamp(30px,4vw,48px);line-height:1.1;margin:12px 0}
-.editorial-workshop details {border-top:1px solid #aaa99f;padding:15px 0}
-.editorial-workshop details:last-child {border-bottom:1px solid #aaa99f}
-.editorial-workshop summary {cursor:pointer;font-size:26px}
-.editorial-workshop p {margin:10px 0;line-height:1.6}
-.editorial-workshop a {text-decoration:underline;color:#304c40}
-.portfolio-home .portfolio-facts {margin-bottom:48px}
-.portfolio-home .portfolio-section {border-top:2px solid #222820;padding-top:22px}
-.portfolio-home .portfolio-section-heading h2 {font-size:clamp(32px,4vw,52px)}
-.portfolio-home .portfolio-project-grid {grid-template-columns:1fr 1fr .8fr;gap:28px}
-.portfolio-home .portfolio-project-card {padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;min-height:0}
-.portfolio-home .portfolio-project-card:hover,.portfolio-home .portfolio-project-card:focus-within {transform:none;box-shadow:none}
-.portfolio-home .portfolio-project-card:nth-child(3) {grid-column:auto;background:#233a30;color:#f8f6f1;padding:28px}
-.portfolio-home .portfolio-project-card:nth-child(3) :is(h3,p,span,a) {color:#f8f6f1!important}
-.portfolio-home .portfolio-project-card:nth-child(3) .portfolio-tags span {background:transparent;border-color:#77877c}
-.portfolio-home .portfolio-project-card h3 {font-size:clamp(25px,3vw,37px);line-height:1.12;margin:12px 0}
-.portfolio-home .portfolio-project-card > p:not(.portfolio-project-type) {font-family:Georgia,serif;font-size:17px;line-height:1.5}
-.portfolio-home .portfolio-tags span {border-radius:0;background:transparent}
-.portfolio-home .portfolio-project-meta {align-items:start;flex-direction:column}
-.portfolio-home .portfolio-project-meta > span {max-width:none}
-.portfolio-home .portfolio-project-meta a,.portfolio-home .portfolio-inline-link {text-decoration:underline;text-underline-offset:3px;color:#304c40}
-.portfolio-home .portfolio-bottom-grid {border-top:2px solid #222820;padding-top:28px;gap:36px}
-.portfolio-home .portfolio-background,.portfolio-home .portfolio-research-card {border:0;border-radius:0;background:transparent;padding:0}
-.portfolio-home .portfolio-bottom-grid h2 {font-size:36px}
-.portfolio-home .portfolio-bottom-grid p {font-family:Georgia,serif;font-size:17px}
-.portfolio-home .portfolio-footer {background:#233a30;color:#f8f6f1;padding:30px}
-.portfolio-home .portfolio-footer a {color:#f8f6f1}
-.VPDoc .vp-doc h2 {border-top:1px solid #c9c7bd}
-.VPDoc .vp-doc table,.VPDoc .vp-doc img {border-radius:0}
-.VPDoc .vp-doc {font-size:16px}
-@media(max-width:900px){.portfolio-home .portfolio-hero,.editorial-workshop {grid-template-columns:1fr;gap:26px}.portfolio-home .portfolio-project-grid{grid-template-columns:1fr 1fr}.portfolio-home .portfolio-project-card:nth-child(3){grid-column:1/-1}}
-@media(max-width:560px){.portfolio-home{padding:28px 20px 0}.portfolio-home .portfolio-project-grid,.portfolio-home .portfolio-bottom-grid{grid-template-columns:1fr}.editorial-workshop{padding:22px}.portfolio-home .portfolio-title{font-size:52px}.portfolio-home .portfolio-lede{font-size:18px}}
-
-.portfolio-home .editorial-about-section {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center;border-top:2px solid var(--portfolio-ink);padding:40px 0;margin:0 0 36px}
-.editorial-about-section .editorial-image {margin:0}
-.editorial-about-section h2,.editorial-evidence h2 {font-size:clamp(32px,4vw,52px);line-height:1.12;margin:12px 0 20px}
-.editorial-about-section p,.editorial-evidence p {font-family:Georgia,serif;font-size:17px;line-height:1.6;margin:0 0 16px;color:var(--portfolio-muted)}
-.editorial-evidence {border-top:2px solid var(--portfolio-ink);padding:32px 0 48px}
-.editorial-evidence-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.editorial-evidence-grid article {border-left:1px solid var(--portfolio-line);padding-left:18px}
-.editorial-evidence-grid h3 {font-size:26px;line-height:1.2;margin:0 0 12px}
-.editorial-evidence-grid a {font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:var(--portfolio-accent)}
-@media(max-width:700px){.portfolio-home .editorial-about-section,.editorial-evidence-grid {grid-template-columns:1fr}.editorial-evidence-grid article {padding:12px 0;border-left:0;border-top:1px solid var(--portfolio-line)}}
+/* Image-led spacing, retaining the original portfolio identity. */
+.portfolio-hero-image,.portfolio-about-image {margin:0;min-width:0}
+.portfolio-hero-image img,.portfolio-about-image img {display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
+.portfolio-hero-image figcaption {font-size:12px;color:var(--portfolio-muted);padding:8px 0}
+.portfolio-about-image {margin-bottom:20px;max-width:340px}
+.portfolio-bottom-grid {align-items:start;gap:24px}
+.portfolio-section {border-top:1px solid var(--portfolio-line);padding-top:28px}
+.portfolio-project-grid {gap:24px}
+.portfolio-home .portfolio-project-card:hover {transform:translateY(-2px)}
