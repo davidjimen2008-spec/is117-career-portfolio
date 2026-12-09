@@ -617,8 +617,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   padding: 40px 32px;
   color: var(--portfolio-ink);
   border-top: 1px solid var(--portfolio-line);
-  max-width: 1160px;
-  margin: 0 auto;
+  width: 100%;
 }
 
 .portfolio-footer-top {
