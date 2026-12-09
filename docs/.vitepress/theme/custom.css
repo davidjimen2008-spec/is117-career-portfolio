@@ -491,7 +491,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 .portfolio-process-image img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 5 / 4;
   object-fit: cover;
   object-position: center;
   transition: transform 0.3s ease;
