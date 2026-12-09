@@ -440,6 +440,65 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   margin-top: 16px;
   padding-top: 12px;
 }
+.portfolio-tools {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--portfolio-line);
+}
+.portfolio-tools-label {
+  display: block;
+  color: var(--portfolio-muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.portfolio-tools-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.portfolio-tool-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 999px;
+  background: var(--portfolio-surface);
+  color: var(--portfolio-ink);
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: default;
+}
+.portfolio-tool-badge:hover {
+  border-color: var(--portfolio-accent);
+  background: var(--portfolio-accent);
+  color: white;
+}
+.portfolio-about-visual {
+  display: flex;
+  align-items: center;
+}
+.portfolio-process-image {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 12px;
+  background: var(--portfolio-surface-soft);
+  width: 100%;
+}
+.portfolio-process-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+.portfolio-process-image:hover img {
+  transform: scale(1.02);
+}
 .portfolio-facts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

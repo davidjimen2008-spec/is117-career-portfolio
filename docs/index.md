@@ -90,25 +90,35 @@ description: Project stories, design decisions, and source-linked evidence from 
     </div>
   </section>
 
-  <section class="portfolio-bottom-expanded" aria-label="About David">
+  <section class="portfolio-bottom-expanded" aria-label="Development Process">
     <div class="portfolio-about-me">
-      <span class="portfolio-kicker">A little about me</span>
-      <h2>Curiosity backed by follow-through.</h2>
+      <span class="portfolio-kicker">MY PROCESS</span>
+      <h2>From idea to working solution.</h2>
       <div class="portfolio-about-content">
         <div class="portfolio-about-text">
           <div class="portfolio-visual-embedded">
-            <div class="portfolio-visual-head"><span>HOW I APPROACH THE WORK</span><span class="portfolio-spark" aria-hidden="true">✳</span></div>
+            <div class="portfolio-visual-head"><span>HOW I APPROACH A PROJECT</span><span class="portfolio-spark" aria-hidden="true">✳</span></div>
             <div class="portfolio-steps">
-              <div class="portfolio-step"><span class="portfolio-step-no">01</span><div><strong>Understand</strong><p>Start with the audience, research, and the problem to solve.</p></div></div>
-              <div class="portfolio-step"><span class="portfolio-step-no">02</span><div><strong>Shape</strong><p>Turn findings into clear layouts and considered project decisions.</p></div></div>
-              <div class="portfolio-step"><span class="portfolio-step-no">03</span><div><strong>Show the evidence</strong><p>Link contributions, project status, and implementation records.</p></div></div>
+              <div class="portfolio-step"><span class="portfolio-step-no">01</span><div><strong>Plan</strong><p>Define the user, goal, and key requirements.</p></div></div>
+              <div class="portfolio-step"><span class="portfolio-step-no">02</span><div><strong>Build</strong><p>Develop the solution with a clean, responsive, and usable design.</p></div></div>
+              <div class="portfolio-step"><span class="portfolio-step-no">03</span><div><strong>Test & Improve</strong><p>Check the solution with real users, fix issues, and refine it based on feedback.</p></div></div>
             </div>
-            <div class="portfolio-visual-foot"><span class="portfolio-status-dot" aria-hidden="true"></span> Project details include source links and honest status notes.</div>
+            <div class="portfolio-tools">
+              <span class="portfolio-tools-label">Tools I use</span>
+              <div class="portfolio-tools-list">
+                <span class="portfolio-tool-badge">GitHub</span>
+                <span class="portfolio-tool-badge">VS Code</span>
+                <span class="portfolio-tool-badge">HTML</span>
+                <span class="portfolio-tool-badge">CSS</span>
+                <span class="portfolio-tool-badge">JavaScript</span>
+              </div>
+            </div>
           </div>
-          <p>I'm David Jimenez, an NJIT Enterprise AI student with a passion for building thoughtful, well-documented solutions. My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, NASA HUNCH finalist recognition, and hands-on projects that bring research, interface decisions, and implementation evidence together.</p>
-          <p>I approach every project by starting with the audience and the problem to solve, shaping clear layouts and considered decisions, and showing the evidence through linked contributions and honest status notes. Whether working independently or collaborating with teams, I focus on creating experiences that work and decisions I can explain.</p>
-          <p>Beyond the projects here, I'm interested in the intersection of AI, user experience design, and how to build products that genuinely serve their intended users. I value transparency, continuous learning, and work I can be proud to show.</p>
-          <a class="portfolio-inline-link" href="./portfolio/layout-b">See full education, experience, and skills <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="portfolio-about-visual">
+          <figure class="portfolio-process-image">
+            <img src="/images/process-planning.png" alt="Team collaborating on whiteboard sketches and wireframes for project planning with laptop and design tools.">
+          </figure>
         </div>
       </div>
     </div>
