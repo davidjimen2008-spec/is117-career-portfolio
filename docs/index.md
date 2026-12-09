@@ -9,7 +9,7 @@ description: Project stories, design decisions, and source-linked evidence from 
     <div class="portfolio-hero-copy">
       <span class="portfolio-eyebrow">NJIT · Enterprise AI · Project portfolio</span>
       <h1 class="portfolio-title" id="portfolio-title">Thoughtful work.<br><em>Clear evidence.</em></h1>
-      <p class="portfolio-lede">I'm David Jimenez, an NJIT Enterprise AI student exploring software engineering, web development, and AI. Here you'll find the projects I've helped shape, the decisions behind them, and links to the work itself.</p>
+      <p class="portfolio-lede">I'm David Jimenez, an NJIT Enterprise AI student exploring software engineering, web development, and AI. I approach every project by asking: *Who is this for? What problem does it solve? How do we know it works?* Here you'll find the projects I've helped shape, the decisions behind them, real evidence from testing and deployment, and links to explore the work itself. Each story connects the concept to what actually shipped.</p>
       <div class="portfolio-actions">
         <a class="portfolio-button primary" href="./portfolio/layout-a">Explore my projects <span aria-hidden="true">↗</span></a>
         <a class="portfolio-button secondary" href="./portfolio/layout-b">View résumé</a>

@@ -256,7 +256,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 .portfolio-home *, .portfolio-home *::before, .portfolio-home *::after { box-sizing: border-box; }
 .portfolio-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.12fr) minmax(330px, .88fr);
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 1.1fr);
   gap: clamp(36px, 6vw, 78px);
   align-items: center;
   padding: 20px 0 56px;
