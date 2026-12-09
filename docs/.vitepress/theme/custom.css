@@ -390,6 +390,20 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   font-size: 10px;
   line-height: 1.5;
 }
+.portfolio-hero-portrait {
+  margin: 0 0 20px;
+  overflow: hidden;
+  border: 1px solid #5b587c;
+  border-radius: 16px;
+  background: rgba(40, 44, 65, 0.6);
+}
+.portfolio-hero-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1.2;
+  object-fit: cover;
+  object-position: center;
+}
 .portfolio-status-dot { flex: 0 0 7px; width: 7px; height: 7px; border-radius: 50%; background: #52c5a6; }
 .portfolio-facts {
   display: grid;
