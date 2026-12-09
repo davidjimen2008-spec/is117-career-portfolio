@@ -415,7 +415,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 .portfolio-visual-image img {
   display: block;
   width: 100%;
-  aspect-ratio: 9 / 11;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: center;
 }
