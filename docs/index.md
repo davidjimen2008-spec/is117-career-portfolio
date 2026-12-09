@@ -141,7 +141,7 @@ description: Project stories, design decisions, and source-linked evidence from 
           LinkedIn
         </a>
         <a href="./portfolio/layout-b">Résumé</a>
-        <a href="#" class="portfolio-footer-back-to-top">Back to top <span aria-hidden="true">↑</span></a>
+        <a href="javascript:void(0);" class="portfolio-footer-back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Back to top <span aria-hidden="true">↑</span></a>
       </nav>
     </div>
     <div class="portfolio-footer-divider"></div>
