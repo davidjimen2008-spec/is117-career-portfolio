@@ -36,10 +36,6 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/davidjimen2008-spec' },
       { icon: 'linkedin', link: 'https://www.linkedin.com/in/david-jimenez-1674173b7' }
     ],
-    footer: {
-      message: 'IS117-005 · Project work, source-linked evidence, and transparent status <span role="navigation" aria-label="More portfolio links"><a href="/is117-career-portfolio/portfolio/layout-a">Layout A</a><a href="/is117-career-portfolio/portfolio/layout-b">Layout B</a><a href="/is117-career-portfolio/review/log">Review history</a></span>',
-      copyright: 'Career information changes. Verify requirements on original employer sites.'
-    },
     search: { provider: 'local' }
   },
   vite: { resolve: { alias: [{ find: '@', replacement: fileURLToPath(new URL('../', import.meta.url)) }] } }
