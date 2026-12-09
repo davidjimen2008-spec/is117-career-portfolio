@@ -405,6 +405,44 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   object-position: center;
 }
 .portfolio-status-dot { flex: 0 0 7px; width: 7px; height: 7px; border-radius: 50%; background: #52c5a6; }
+.portfolio-visual-image {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 12px;
+  background: var(--portfolio-surface-soft);
+}
+.portfolio-visual-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+.portfolio-visual-image figcaption {
+  padding: 10px 12px;
+  color: var(--portfolio-muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+.portfolio-visual-embedded {
+  margin: 0 0 32px;
+  padding: 20px;
+  border: 1px solid var(--portfolio-line);
+  border-radius: 12px;
+  background: var(--portfolio-surface-soft);
+}
+.portfolio-visual-embedded .portfolio-steps {
+  gap: 8px;
+  margin-top: 12px;
+}
+.portfolio-visual-embedded .portfolio-step {
+  padding: 12px 0;
+}
+.portfolio-visual-embedded .portfolio-visual-foot {
+  margin-top: 16px;
+  padding-top: 12px;
+}
 .portfolio-facts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

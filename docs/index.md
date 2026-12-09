@@ -19,14 +19,11 @@ description: Project stories, design decisions, and source-linked evidence from 
         <a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <aside class="portfolio-visual" aria-label="How I approach project work">
-      <div class="portfolio-visual-head"><span>HOW I APPROACH THE WORK</span><span class="portfolio-spark" aria-hidden="true">✳</span></div>
-      <div class="portfolio-steps">
-        <div class="portfolio-step"><span class="portfolio-step-no">01</span><div><strong>Understand</strong><p>Start with the audience, research, and the problem to solve.</p></div></div>
-        <div class="portfolio-step"><span class="portfolio-step-no">02</span><div><strong>Shape</strong><p>Turn findings into clear layouts and considered project decisions.</p></div></div>
-        <div class="portfolio-step"><span class="portfolio-step-no">03</span><div><strong>Show the evidence</strong><p>Link contributions, project status, and implementation records.</p></div></div>
-      </div>
-      <div class="portfolio-visual-foot"><span class="portfolio-status-dot" aria-hidden="true"></span> Project details include source links and honest status notes.</div>
+    <aside class="portfolio-visual" aria-label="Coding and development work">
+      <figure class="portfolio-visual-image">
+        <img src="/images/david-coding.png" alt="David working on code at a laptop with multiple screens showing development environment with syntax highlighting and design tools.">
+        <figcaption>Development and design in action</figcaption>
+      </figure>
     </aside>
   </section>
 
@@ -99,6 +96,15 @@ description: Project stories, design decisions, and source-linked evidence from 
       <h2>Curiosity backed by follow-through.</h2>
       <div class="portfolio-about-content">
         <div class="portfolio-about-text">
+          <div class="portfolio-visual-embedded">
+            <div class="portfolio-visual-head"><span>HOW I APPROACH THE WORK</span><span class="portfolio-spark" aria-hidden="true">✳</span></div>
+            <div class="portfolio-steps">
+              <div class="portfolio-step"><span class="portfolio-step-no">01</span><div><strong>Understand</strong><p>Start with the audience, research, and the problem to solve.</p></div></div>
+              <div class="portfolio-step"><span class="portfolio-step-no">02</span><div><strong>Shape</strong><p>Turn findings into clear layouts and considered project decisions.</p></div></div>
+              <div class="portfolio-step"><span class="portfolio-step-no">03</span><div><strong>Show the evidence</strong><p>Link contributions, project status, and implementation records.</p></div></div>
+            </div>
+            <div class="portfolio-visual-foot"><span class="portfolio-status-dot" aria-hidden="true"></span> Project details include source links and honest status notes.</div>
+          </div>
           <p>I'm David Jimenez, an NJIT Enterprise AI student with a passion for building thoughtful, well-documented solutions. My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, NASA HUNCH finalist recognition, and hands-on projects that bring research, interface decisions, and implementation evidence together.</p>
           <p>I approach every project by starting with the audience and the problem to solve, shaping clear layouts and considered decisions, and showing the evidence through linked contributions and honest status notes. Whether working independently or collaborating with teams, I focus on creating experiences that work and decisions I can explain.</p>
           <p>Beyond the projects here, I'm interested in the intersection of AI, user experience design, and how to build products that genuinely serve their intended users. I value transparency, continuous learning, and work I can be proud to show.</p>
