@@ -969,3 +969,47 @@ html.route-entering .VPContent { animation: portfolio-route-enter .32s ease both
   .portfolio-visual:hover, .portfolio-step:hover,
   .VPDoc .vp-doc img:hover, .portfolio-home img:hover { transform: none; }
 }
+
+/* Sidebar toggle and visibility */
+.sidebar-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  padding: 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--vp-c-text-2);
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.sidebar-toggle-btn:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.sidebar-toggle-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Hide sidebar on homepage */
+.sidebar-disabled-homepage .VPSidebar {
+  display: none !important;
+}
+
+/* Hide sidebar when toggled */
+.sidebar-hidden .VPSidebar {
+  display: none !important;
+}
+
+.sidebar-hidden .VPDoc {
+  margin-left: 0 !important;
+}

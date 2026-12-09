@@ -1,13 +1,37 @@
 <script setup lang="ts">
 import { useRoute } from 'vitepress'
+import { ref, computed } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 
 const { Layout } = DefaultTheme
 const route = useRoute()
+const sidebarOpen = ref(true)
+
+const isHomepage = computed(() => route.path === '/' || route.path === '/is117-career-portfolio/')
+const shouldHideSidebar = computed(() => isHomepage.value)
+const sidebarHidden = computed(() => !sidebarOpen.value && !isHomepage.value)
 </script>
 
 <template>
-  <Layout>
+  <Layout :class="{ 'sidebar-hidden': sidebarHidden, 'sidebar-disabled-homepage': shouldHideSidebar }">
+    <template #nav-bar-title-before v-if="!shouldHideSidebar">
+      <button 
+        @click="sidebarOpen = !sidebarOpen"
+        class="sidebar-toggle-btn"
+        :title="sidebarOpen ? 'Hide sidebar' : 'Show sidebar'"
+        aria-label="Toggle sidebar">
+        <svg v-if="sidebarOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="21" y1="6" x2="3" y2="6"></line>
+          <line x1="21" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="18" x2="3" y2="18"></line>
+        </svg>
+      </button>
+    </template>
     <template #layout-bottom>
       <footer class="portfolio-footer-unified">
         <div class="portfolio-footer-top">
