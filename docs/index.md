@@ -66,29 +66,45 @@ description: Project stories, design decisions, and source-linked evidence from 
         <div class="portfolio-tags" aria-label="Project themes"><span>Research</span><span>Information design</span><span>Teamwork</span></div>
         <div class="portfolio-project-meta"><span>Shared work with Shakti Anandkumar, whose contributions are credited in the case study.</span><a href="https://davidjimen2008-spec.github.io/is117-group-business/">Visit website <span aria-hidden="true">↗</span></a></div>
       </article>
-      <article class="portfolio-project-card accent-amber">
-        <div class="portfolio-card-top"><span>03 / RESEARCH &amp; DOCUMENTATION</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
-        <h3>Career research</h3>
-        <p class="portfolio-project-type">Employer evidence · Research portfolio</p>
-        <p>Original role sources, a comparison of employer expectations, and a traceable plan connecting findings to proposed project work.</p>
-        <div class="portfolio-tags" aria-label="Research topics"><span>Source evaluation</span><span>Career planning</span><span>Review history</span></div>
-        <div class="portfolio-project-meta"><span>Research notes are dated; role availability and some source details remain unverified.</span><a href="./research/roles">Explore the research <span aria-hidden="true">→</span></a></div>
+      <article class="portfolio-project-card accent-indigo">
+        <figure class="portfolio-project-image">
+          <img src="/images/junova-live.png" alt="Screenshot of JUNOVA mission assistant dashboard showing mission overview, health and wellness status, and mission timeline for astronaut support.">
+          <figcaption>JUNOVA mission dashboard · space operations interface</figcaption>
+        </figure>
+        <div class="portfolio-card-top"><span>03 / AI ASSISTANT PROJECT</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
+        <h3>JUNOVA</h3>
+        <p class="portfolio-project-type">Space Mission Support · Chat Assistant</p>
+        <p>A space mission assistant chat application designed for astronauts. JUNOVA provides task planning, health and wellness tracking, companionship, lab work support, and entertainment with a dark blue and purple space-themed interface.</p>
+        <div class="portfolio-tags" aria-label="Project themes"><span>React</span><span>AI Assistant</span><span>Space Tech</span></div>
+        <div class="portfolio-project-meta"><span>Current version runs fully offline with keyword-matching responses optimized for mission-critical accuracy.</span><a href="#junova">Learn more <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="portfolio-project-card accent-emerald">
+        <figure class="portfolio-project-image">
+          <img src="/images/peersci-live.png" alt="Screenshot of PeerSci homepage showing 'Science, explained by students who've already mastered it' with peer learning interface and resource navigation.">
+          <figcaption>PeerSci student learning platform · homepage</figcaption>
+        </figure>
+        <div class="portfolio-card-top"><span>04 / EDUCATION PLATFORM</span><span class="portfolio-card-mark" aria-hidden="true">↗</span></div>
+        <h3>PeerSci</h3>
+        <p class="portfolio-project-type">Science Learning Platform · AP Biology</p>
+        <p>A student-powered science learning platform where high school students help peers master science concepts. Features live peer-led sessions, AP Biology Units 1–8 resources with structured lesson workflows, and dashboard tracking for learning progress.</p>
+        <div class="portfolio-tags" aria-label="Project themes"><span>Education Tech</span><span>Peer Learning</span><span>Science</span></div>
+        <div class="portfolio-project-meta"><span>AP Biology Units 1–8 and peer session infrastructure are in development with student mentor oversight.</span><a href="#peersci">Learn more <span aria-hidden="true">↗</span></a></div>
       </article>
     </div>
   </section>
 
-  <section class="portfolio-bottom-grid" aria-label="Background and research">
-    <div class="portfolio-background">
+  <section class="portfolio-bottom-expanded" aria-label="About David">
+    <div class="portfolio-about-me">
       <span class="portfolio-kicker">A little about me</span>
       <h2>Curiosity backed by follow-through.</h2>
-      <p>My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, and projects that bring research, interface decisions, and review together.</p>
-      <a class="portfolio-inline-link" href="./portfolio/layout-b">See education, experience, and skills <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="portfolio-research-card">
-      <span class="portfolio-kicker">Behind the projects</span>
-      <h2>Research you can trace.</h2>
-      <p>See how employer-posting notes connect to project ideas, planned checks, and review decisions. The documentation distinguishes completed work from proposals and pending verification.</p>
-      <a class="portfolio-inline-link" href="./research/comparison">Follow the evidence trail <span aria-hidden="true">→</span></a>
+      <div class="portfolio-about-content">
+        <div class="portfolio-about-text">
+          <p>I'm David Jimenez, an NJIT Enterprise AI student with a passion for building thoughtful, well-documented solutions. My résumé includes Enterprise AI studies at NJIT, the RTX Future Ready Engineers Program, NASA HUNCH finalist recognition, and hands-on projects that bring research, interface decisions, and implementation evidence together.</p>
+          <p>I approach every project by starting with the audience and the problem to solve, shaping clear layouts and considered decisions, and showing the evidence through linked contributions and honest status notes. Whether working independently or collaborating with teams, I focus on creating experiences that work and decisions I can explain.</p>
+          <p>Beyond the projects here, I'm interested in the intersection of AI, user experience design, and how to build products that genuinely serve their intended users. I value transparency, continuous learning, and work I can be proud to show.</p>
+          <a class="portfolio-inline-link" href="./portfolio/layout-b">See full education, experience, and skills <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </div>
   </section>
 
