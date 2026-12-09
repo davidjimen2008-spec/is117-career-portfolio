@@ -614,7 +614,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   display: flex;
   flex-direction: column;
   gap: 16px;
-  padding: 80px 32px;
+  padding: 40px 32px;
   color: var(--portfolio-ink);
   border-top: 1px solid var(--portfolio-line);
   max-width: 1160px;
@@ -795,7 +795,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   .portfolio-project-grid { grid-template-columns: 1fr; }
   .portfolio-project-card:nth-child(3) { grid-column: auto; }
   .portfolio-about-content { grid-template-columns: 1fr; gap: 24px; }
-  .portfolio-footer-unified { padding: 60px 22px; }
+  .portfolio-footer-unified { padding: 32px 22px; }
   .portfolio-footer-top { flex-direction: column; align-items: flex-start; gap: 16px; }
   .portfolio-footer-links { justify-content: flex-start; gap: 16px; }
   .portfolio-footer-back-to-top { margin-left: 0; }
@@ -818,7 +818,7 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   .portfolio-project-meta { align-items: start; flex-direction: column; }
   .portfolio-project-meta > span { max-width: none; }
   .portfolio-footer { align-items: start; flex-direction: column; }
-  .portfolio-footer-unified { padding: 48px 22px; }
+  .portfolio-footer-unified { padding: 32px 22px; }
   .portfolio-footer-top { gap: 12px; }
   .portfolio-footer-name { font-size: clamp(16px, 4vw, 20px); }
   .portfolio-footer-links { flex-direction: column; gap: 12px; align-items: flex-start; font-size: 11px; }
