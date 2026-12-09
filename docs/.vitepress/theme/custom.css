@@ -624,8 +624,8 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   align-items: center;
   justify-content: space-between;
   gap: 40px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid var(--portfolio-line);
+  padding-bottom: 0;
+  border-bottom: none;
 }
 
 .portfolio-footer-branding {
@@ -718,58 +718,35 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
 }
 
 .portfolio-footer-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-  font-size: 11px;
-  color: var(--portfolio-muted);
-  padding: 12px 0 0 0;
+  display: none;
 }
 
 .portfolio-footer-info-left {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  flex: 1;
+  display: none;
 }
 
 .portfolio-footer-info-left span {
-  font-size: 11px;
-  color: var(--portfolio-muted);
+  display: none;
 }
 
 .portfolio-footer-status {
-  font-size: 10px;
-  color: var(--portfolio-muted);
-  opacity: 0.8;
+  display: none;
 }
 
 .portfolio-footer-info-right {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  flex-wrap: wrap;
+  display: none;
 }
 
 .portfolio-footer-info-right a {
-  color: var(--portfolio-ink);
-  font-size: 11px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: color .2s ease;
+  display: none;
 }
 
 .portfolio-footer-info-right a:hover {
-  color: var(--vp-c-brand-1);
+  display: none;
 }
 
 .portfolio-footer-disclaimer {
-  font-size: 10px;
-  color: var(--portfolio-muted);
-  opacity: 0.75;
-  padding-top: 8px;
+  display: none;
 }
 
 /* Preserve old footer styles for compatibility */

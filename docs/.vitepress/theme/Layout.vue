@@ -29,19 +29,6 @@ const route = useRoute()
             <a href="javascript:void(0);" class="portfolio-footer-back-to-top" @click="window.scrollTo({top: 0, behavior: 'smooth'})">Back to top <span aria-hidden="true">↑</span></a>
           </nav>
         </div>
-        <div class="portfolio-footer-divider"></div>
-        <div class="portfolio-footer-bottom">
-          <div class="portfolio-footer-info-left">
-            <span>© 2026 David Jimenez. All rights reserved.</span>
-            <span class="portfolio-footer-status">Built for IS117-005 · Project work, source-linked evidence, and transparent status</span>
-          </div>
-          <div class="portfolio-footer-info-right">
-            <a href="/is117-career-portfolio/portfolio/layout-a">Layout A</a>
-            <a href="/is117-career-portfolio/portfolio/layout-b">Layout B</a>
-            <a href="/is117-career-portfolio/review/log">Review history</a>
-          </div>
-        </div>
-        <div class="portfolio-footer-disclaimer">Career information changes. Verify requirements on original employer sites.</div>
       </footer>
     </template>
   </Layout>
