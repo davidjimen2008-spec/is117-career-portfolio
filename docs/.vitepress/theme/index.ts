@@ -1,8 +1,10 @@
 import DefaultTheme from 'vitepress/theme'
+import Layout from './Layout.vue'
 import './custom.css'
 
 export default {
   extends: DefaultTheme,
+  Layout,
   enhanceApp({ router }) {
     if (typeof window === 'undefined' || typeof document === 'undefined') return
 

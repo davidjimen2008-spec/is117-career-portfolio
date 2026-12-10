@@ -609,6 +609,148 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* Unified footer styles */
+.portfolio-footer-unified {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 40px 32px;
+  color: var(--portfolio-ink);
+  border-top: 1px solid var(--portfolio-line);
+  width: 100%;
+}
+
+.portfolio-footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.portfolio-footer-branding {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.portfolio-footer-name {
+  margin: 0;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 850;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  color: var(--portfolio-ink);
+}
+
+.portfolio-footer-period {
+  color: var(--vp-c-brand-1);
+  font-weight: 850;
+}
+
+.portfolio-footer-subtitle {
+  margin: 0;
+  font-size: 12px;
+  color: var(--portfolio-muted);
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+
+.portfolio-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.portfolio-footer-links a {
+  color: var(--portfolio-ink);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color .2s ease, transform .2s ease;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+
+.portfolio-footer-links a:hover {
+  color: var(--vp-c-brand-1);
+  transform: translateY(-1px);
+}
+
+.portfolio-footer-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0;
+}
+
+.portfolio-footer-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.portfolio-footer-back-to-top {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.portfolio-footer-back-to-top span {
+  display: inline-block;
+  transition: transform .2s ease;
+  margin-left: 2px;
+}
+
+.portfolio-footer-back-to-top:hover span {
+  transform: translateY(-2px);
+}
+
+.portfolio-footer-divider {
+  display: none;
+}
+
+.portfolio-footer-bottom {
+  display: none;
+}
+
+.portfolio-footer-info-left {
+  display: none;
+}
+
+.portfolio-footer-info-left span {
+  display: none;
+}
+
+.portfolio-footer-status {
+  display: none;
+}
+
+.portfolio-footer-info-right {
+  display: none;
+}
+
+.portfolio-footer-info-right a {
+  display: none;
+}
+
+.portfolio-footer-info-right a:hover {
+  display: none;
+}
+
+.portfolio-footer-disclaimer {
+  display: none;
+}
+
+/* Preserve old footer styles for compatibility */
 .portfolio-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 1px solid var(--portfolio-line); color: var(--portfolio-muted); font-size: 11px; }
 .portfolio-footer > div { display: flex; flex-wrap: wrap; gap: 18px; }
 .VPFooter .message [role="navigation"] { display: inline-flex; flex-wrap: wrap; gap: 0 14px; margin-left: 14px; }
@@ -652,6 +794,11 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   .portfolio-project-grid { grid-template-columns: 1fr; }
   .portfolio-project-card:nth-child(3) { grid-column: auto; }
   .portfolio-about-content { grid-template-columns: 1fr; gap: 24px; }
+  .portfolio-footer-unified { padding: 32px 22px; }
+  .portfolio-footer-top { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .portfolio-footer-links { justify-content: flex-start; gap: 16px; }
+  .portfolio-footer-back-to-top { margin-left: 0; }
+  .portfolio-footer-bottom { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 560px) {
   .portfolio-home { padding: 32px 18px 24px; }
@@ -670,6 +817,12 @@ body { background-image: radial-gradient(ellipse 65% 28% at 52% 0%, #8270f00d, t
   .portfolio-project-meta { align-items: start; flex-direction: column; }
   .portfolio-project-meta > span { max-width: none; }
   .portfolio-footer { align-items: start; flex-direction: column; }
+  .portfolio-footer-unified { padding: 32px 22px; }
+  .portfolio-footer-top { gap: 12px; }
+  .portfolio-footer-name { font-size: clamp(16px, 4vw, 20px); }
+  .portfolio-footer-links { flex-direction: column; gap: 12px; align-items: flex-start; font-size: 11px; }
+  .portfolio-footer-bottom { flex-direction: column; gap: 8px; align-items: flex-start; }
+  .portfolio-footer-info-right { flex-direction: column; align-items: flex-start; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portfolio-home *, .portfolio-home *::before, .portfolio-home *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
@@ -815,4 +968,48 @@ html.route-entering .VPContent { animation: portfolio-route-enter .32s ease both
   .portfolio-project-card:hover, .portfolio-project-card:focus-within,
   .portfolio-visual:hover, .portfolio-step:hover,
   .VPDoc .vp-doc img:hover, .portfolio-home img:hover { transform: none; }
+}
+
+/* Sidebar toggle and visibility */
+.sidebar-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  padding: 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--vp-c-text-2);
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.sidebar-toggle-btn:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.sidebar-toggle-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Hide sidebar on homepage */
+.sidebar-disabled-homepage .VPSidebar {
+  display: none !important;
+}
+
+/* Hide sidebar when toggled */
+.sidebar-hidden .VPSidebar {
+  display: none !important;
+}
+
+.sidebar-hidden .VPDoc {
+  margin-left: 0 !important;
 }

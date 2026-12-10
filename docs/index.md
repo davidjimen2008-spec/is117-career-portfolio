@@ -124,5 +124,4 @@ description: Project stories, design decisions, and source-linked evidence from 
     </div>
   </section>
 
-  <footer class="portfolio-footer"><span>Thanks for taking a look.</span><div><a href="https://github.com/davidjimen2008-spec">GitHub</a><a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn</a></div></footer>
 </div>
