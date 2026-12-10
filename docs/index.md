@@ -84,5 +84,24 @@ description: Project stories, design decisions, and source-linked evidence from 
     </div>
   </section>
 
-  <footer class="portfolio-footer"><span>Thanks for taking a look.</span><div><a href="https://github.com/davidjimen2008-spec">GitHub</a><a href="https://www.linkedin.com/in/david-jimenez-1674173b7">LinkedIn</a></div></footer>
+  <footer class="portfolio-footer">
+    <div class="portfolio-footer-top">
+      <div class="portfolio-footer-left">
+        <h3 class="portfolio-footer-name">David Jimenez<span class="portfolio-footer-period">.</span></h3>
+        <p class="portfolio-footer-subtitle">Enterprise AI Student at NJIT</p>
+      </div>
+      <nav class="portfolio-footer-links" aria-label="Footer navigation">
+        <a href="./review/log">Review History</a>
+        <a href="https://github.com/davidjimen2008-spec" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/david-jimenez-1674173b7" aria-label="LinkedIn">LinkedIn</a>
+        <a href="./portfolio/resume">Résumé</a>
+        <a href="#" class="back-to-top">Back to top <span aria-hidden="true">↑</span></a>
+      </nav>
+    </div>
+    <div class="portfolio-footer-divider"></div>
+    <div class="portfolio-footer-bottom">
+      <p>&copy; 2026 David Jimenez. All rights reserved.</p>
+      <p class="portfolio-footer-course-info">IS117-005 · Project work, source-linked evidence, and transparent status</p>
+    </div>
+  </footer>
 </div>

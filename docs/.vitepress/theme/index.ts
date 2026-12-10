@@ -101,5 +101,14 @@ export default {
       revealPage()
       updateProgress()
     })
+
+    // Handle back-to-top link
+    document.addEventListener('click', (e) => {
+      const target = e.target as HTMLElement
+      if (target.closest('.back-to-top')) {
+        e.preventDefault()
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      }
+    })
   }
 }
